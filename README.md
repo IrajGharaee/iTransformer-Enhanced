@@ -134,5 +134,4 @@ Both notebooks were developed and run on Google Colab and assume:
 
 Neither notebook is structured to be run as a plain script outside Colab without adjusting the
 Drive-mount and path-dependent cells.
-#   i T r a n s f o r m e r - E n h a n c e d  
- 
+#
